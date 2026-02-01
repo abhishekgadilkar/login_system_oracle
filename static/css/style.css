@@ -1,0 +1,18 @@
+*{
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.card{
+    border-radius:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+input, button{
+    padding:10px;
+}
